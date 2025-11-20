@@ -1,0 +1,4 @@
+# Python dependencies for Satellite DBMS Streamlit frontend
+streamlit>=1.30
+mysql-connector-python>=8.0
+pandas>=2.2
